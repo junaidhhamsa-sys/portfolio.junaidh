@@ -9,10 +9,10 @@ export const profile = {
   name: "Junaidh Hamsa",
   wordmark: "Junaidh",
   initials: "JH",
-  title: "AI/ML Engineer & Software Engineer",
-  description: "AI/ML Engineer & Software Engineer building intelligent systems, AI agents and data-driven solutions for real-world challenges.",
+  title: "Software Engineer | Python & AI",
+  description: "Software Engineer working with Python and AI, building intelligent systems, AI agents and data-driven solutions for real-world challenges.",
   bio: [
-    "I am an AI/ML Engineer and Software Engineer with a B.Tech in Artificial Intelligence and Data Science. I am passionate about building intelligent applications, developing AI-powered automation systems and solving real-world problems through technology.",
+    "I am a Software Engineer working with Python and AI, with a B.Tech in Artificial Intelligence and Data Science. I am passionate about building intelligent applications, developing AI-powered automation systems and solving real-world problems through technology.",
     "My interests include Generative AI, AI Agents, Machine Learning, Natural Language Processing and software development. I continuously explore emerging technologies and focus on building practical, reliable and scalable solutions.",
   ],
   highlights: [["AI/ML", "Engineering"], ["GenAI", "AI Agents"], ["Python", "Development"]],

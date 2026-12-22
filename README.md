@@ -1,4 +1,4 @@
-# Junaidh Hamsa | AI/ML Engineer & Software Engineer
+# Junaidh Hamsa | Software Engineer | Python & AI
 
 A monochrome portfolio built with the Next.js App Router, React, TypeScript, Tailwind CSS, Motion, Lucide and Simple Icons.
 
