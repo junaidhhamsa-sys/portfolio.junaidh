@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+# Local tool files and the old prototype
+.DS_Store
+.claude/
+.openai/
+AGENTS.md
+dist/
