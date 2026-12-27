@@ -23,6 +23,7 @@ export const projects: Project[] = [
     thumbnail: "career",
     image: "/images/careerpilot.webp",
     github: "https://github.com/junaidhhamsa-sys/CareerPilotAI",
+    demo: "https://careerpilotai-junaidh.streamlit.app",
   },
   {
     slug: "vidscribe",
