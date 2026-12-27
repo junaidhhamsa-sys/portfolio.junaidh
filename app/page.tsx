@@ -1,7 +1,6 @@
 import { About } from "@/components/About"
 import { Contact } from "@/components/Contact"
 import { Experience } from "@/components/Experience"
-import { Footer } from "@/components/Footer"
 import { Hero } from "@/components/Hero"
 import { Navbar } from "@/components/Navbar"
 import { Projects } from "@/components/Projects"
@@ -27,6 +26,5 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }} />
       <Hero /><TechnologyStrip /><About /><Skills /><Projects /><Experience /><Contact />
     </main>
-    <Footer />
   </>
 }

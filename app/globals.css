@@ -135,6 +135,24 @@ button:not(:disabled) { cursor: pointer; }
 .availability-link { background: #fff; border-color: #fff; color: var(--ink); }
 .availability-link:hover { background: #ececf0; border-color: #ececf0; }
 .availability-link:focus-visible { outline-color: #fff; }
+/* With a mouse, only the arrow shows until the pointer comes near it. */
+@media (hover: hover) and (pointer: fine) {
+  .availability { --near: 0; isolation: isolate; border-color: transparent; background: none; backdrop-filter: none; box-shadow: none; }
+  .availability::before {
+    position: absolute;
+    z-index: -1;
+    inset: -1px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: inherit;
+    background: linear-gradient(135deg, rgba(65, 64, 71, 0.76), rgba(34, 33, 40, 0.8));
+    backdrop-filter: blur(20px);
+    box-shadow: 0 14px 32px rgba(17, 16, 21, 0.18);
+    content: "";
+  }
+  .availability::before, .availability-text { opacity: var(--near); transition: opacity .2s ease; }
+  .availability-link { opacity: calc(.45 + .55 * var(--near)); box-shadow: 0 6px 18px rgba(17, 16, 21, 0.22); transition: opacity .2s ease; }
+  .availability:has(:focus-visible) { --near: 1 !important; }
+}
 
 .technology-strip {
   display: flex;
@@ -216,6 +234,7 @@ h3 { margin: 0; font-weight: 650; line-height: 1.28; }
 .socials, .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; list-style: none; margin: 1rem 0 0; padding: 0; }
 .socials a { display: flex; align-items: center; gap: .4rem; }
 .footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; padding-block: 2rem; }
+.contact-identity { margin-top: 2.5rem; }
 .footer p { margin: 0; color: var(--muted); font-size: .875rem; }
 .footer .socials { margin: 0; font-size: .875rem; }
 .footer-links { margin: 0; font-size: .875rem; }

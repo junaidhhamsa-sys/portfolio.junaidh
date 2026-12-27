@@ -11,7 +11,7 @@ export function ProjectThumbnail({ project }: { project: Project }) {
   }[project.thumbnail]
   if (project.image) {
     return <div className="project-art project-shot">
-      <img src={project.image} alt={project.title + " front page"} width={1600} height={935} />
+      <img src={project.image} alt={project.title + " screenshot"} width={1600} height={935} />
     </div>
   }
   return <div className={"project-art " + project.thumbnail} aria-hidden="true">
