@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import "@fontsource-variable/inter"
+import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { profile } from "@/data/profile"
 
@@ -12,5 +13,5 @@ export const metadata: Metadata = {
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body id="home"><a className="skip-link" href="#main">Skip to content</a>{children}</body></html>
+  return <html lang="en"><body id="home"><a className="skip-link" href="#main">Skip to content</a>{children}<Analytics /></body></html>
 }
