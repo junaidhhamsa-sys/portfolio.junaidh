@@ -135,6 +135,24 @@ button:not(:disabled) { cursor: pointer; }
 .availability-link { background: #fff; border-color: #fff; color: var(--ink); }
 .availability-link:hover { background: #ececf0; border-color: #ececf0; }
 .availability-link:focus-visible { outline-color: #fff; }
+/* On phones the text fades after a few seconds and the arrow stays, faint. */
+@media (max-width: 767px) and (hover: none) {
+  .availability { isolation: isolate; border-color: transparent; background: none; backdrop-filter: none; box-shadow: none; }
+  .availability::before {
+    position: absolute;
+    z-index: -1;
+    inset: -1px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: inherit;
+    background: linear-gradient(135deg, rgba(65, 64, 71, 0.76), rgba(34, 33, 40, 0.8));
+    backdrop-filter: blur(20px);
+    box-shadow: 0 14px 32px rgba(17, 16, 21, 0.18);
+    content: "";
+  }
+  .availability::before, .availability-text, .availability-link { transition: opacity .4s ease; }
+  .availability[data-faded]::before, .availability[data-faded] .availability-text { opacity: 0; transition-duration: 1.8s; }
+  .availability[data-faded] .availability-link { opacity: .45; box-shadow: 0 6px 18px rgba(17, 16, 21, 0.22); transition-duration: 1.8s; }
+}
 /* With a mouse, only the arrow shows until the pointer comes near it. */
 @media (hover: hover) and (pointer: fine) {
   .availability { --near: 0; isolation: isolate; border-color: transparent; background: none; backdrop-filter: none; box-shadow: none; }
